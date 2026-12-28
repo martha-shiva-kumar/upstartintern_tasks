@@ -1,0 +1,2 @@
+# Zero required third-party packages — runs on Python 3.10+ standard library.
+# Optional live LLM mode uses env vars: LLM_BASE_URL, LLM_API_KEY, LLM_MODEL.
